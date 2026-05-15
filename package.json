@@ -15,7 +15,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js"
+    "start": "node index.js",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "keywords": [
     "proxy"
@@ -29,5 +31,8 @@
   "bugs": {
     "url": "https://github.com/z1g-project/terbium/issues"
   },
-  "homepage": "https://github.com/z1g-rpoject/terbium#readme"
+  "homepage": "https://github.com/z1g-rpoject/terbium#readme",
+  "devDependencies": {
+    "wrangler": "^4.92.0"
+  }
 }
